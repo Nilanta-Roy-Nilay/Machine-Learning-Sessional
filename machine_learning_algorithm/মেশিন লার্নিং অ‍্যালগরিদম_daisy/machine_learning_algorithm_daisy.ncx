@@ -1,0 +1,1153 @@
+<?xml version="1.0" ?>
+<!DOCTYPE ncx
+  PUBLIC '-//NISO//DTD ncx 2005-1//EN'
+  'http://www.daisy.org/z3986/2005/ncx-2005-1.dtd'>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
+  <head>
+    <smilCustomTest id="pagenumCustomTest" defaultState="false" override="visible" bookStruct="PAGE_NUMBER"/>
+    <smilCustomTest id="headerCustomTest" defaultState="false" override="visible" bookStruct="PAGE_NUMBER"/>
+    <meta name="dtb:uid" content="machine_learning_algorithm"/>
+    <meta name="dtb:generator" content="Internet Archive - archive.org"/>
+    <meta name="dtb:depth" content="2"/>
+    <meta name="dtb:totalPageCount" content="182"/>
+    <meta name="dtb:maxPageNumber" content="188"/>
+  </head>
+  <docTitle>
+    <text>মেশিন লার্নিং অ‍্যালগরিদম</text>
+  </docTitle>
+  <docAuthor>
+    <text>নাফিস নিহাল</text>
+  </docAuthor>
+  <navMap>
+    <navInfo>
+      <text>Book navigation</text>
+    </navInfo>
+    <navPoint id="level1_00004" class="navpoint-level-level1" playOrder="1">
+      <navLabel>
+        <text>Producer's Note</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#h1_00005"/>
+      <navPoint id="level2_00006" class="navpoint-level-level2" playOrder="2">
+        <navLabel>
+          <text>About Internet Archive Daisy Books</text>
+        </navLabel>
+        <content src="machine_learning_algorithm_daisy.smil#h2_00007"/>
+      </navPoint>
+      <navPoint id="level2_00009" class="navpoint-level-level2" playOrder="3">
+        <navLabel>
+          <text>About this DAISY book</text>
+        </navLabel>
+        <content src="machine_learning_algorithm_daisy.smil#h2_00010"/>
+      </navPoint>
+      <navPoint id="level2_00012" class="navpoint-level-level2" playOrder="4">
+        <navLabel>
+          <text>About the Internet Archive</text>
+        </navLabel>
+        <content src="machine_learning_algorithm_daisy.smil#h2_00013"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="level1_00016" class="navpoint-level-level1" playOrder="5">
+      <navLabel>
+        <text>Book</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#h1_00017"/>
+    </navPoint>
+  </navMap>
+  <pageList>
+    <navLabel>
+      <text>Pages</text>
+    </navLabel>
+    <pageTarget id="pagenum_00053" value="৭" type="normal" playOrder="6">
+      <navLabel>
+        <text>৭</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00053"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00065" value="8" type="normal" playOrder="7">
+      <navLabel>
+        <text>8</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00065"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00083" value="9" type="normal" playOrder="8">
+      <navLabel>
+        <text>9</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00083"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00089" value="১০" type="normal" playOrder="9">
+      <navLabel>
+        <text>১০</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00089"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00092" value="11" type="normal" playOrder="10">
+      <navLabel>
+        <text>11</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00092"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00098" value="12" type="normal" playOrder="11">
+      <navLabel>
+        <text>12</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00098"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00103" value="13" type="normal" playOrder="12">
+      <navLabel>
+        <text>13</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00103"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00107" value="14" type="normal" playOrder="13">
+      <navLabel>
+        <text>14</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00107"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00114" value="15" type="normal" playOrder="14">
+      <navLabel>
+        <text>15</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00114"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00116" value="১৬" type="normal" playOrder="15">
+      <navLabel>
+        <text>১৬</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00116"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00119" value="17" type="normal" playOrder="16">
+      <navLabel>
+        <text>17</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00119"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00122" value="১৮" type="normal" playOrder="17">
+      <navLabel>
+        <text>১৮</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00122"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00128" value="19" type="normal" playOrder="18">
+      <navLabel>
+        <text>19</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00128"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00140" value="20" type="normal" playOrder="19">
+      <navLabel>
+        <text>20</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00140"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00146" value="২১" type="normal" playOrder="20">
+      <navLabel>
+        <text>২১</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00146"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00154" value="22" type="normal" playOrder="21">
+      <navLabel>
+        <text>22</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00154"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00163" value="২৩" type="normal" playOrder="22">
+      <navLabel>
+        <text>২৩</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00163"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00171" value="২৪" type="normal" playOrder="23">
+      <navLabel>
+        <text>২৪</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00171"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00177" value="২৫" type="normal" playOrder="24">
+      <navLabel>
+        <text>২৫</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00177"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00183" value="২৬" type="normal" playOrder="25">
+      <navLabel>
+        <text>২৬</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00183"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00196" value="২৭" type="normal" playOrder="26">
+      <navLabel>
+        <text>২৭</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00196"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00204" value="২৮" type="normal" playOrder="27">
+      <navLabel>
+        <text>২৮</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00204"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00213" value="২৯" type="normal" playOrder="28">
+      <navLabel>
+        <text>২৯</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00213"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00222" value="৩০" type="normal" playOrder="29">
+      <navLabel>
+        <text>৩০</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00222"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00228" value="৩১" type="normal" playOrder="30">
+      <navLabel>
+        <text>৩১</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00228"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00238" value="32" type="normal" playOrder="31">
+      <navLabel>
+        <text>32</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00238"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00256" value="33" type="normal" playOrder="32">
+      <navLabel>
+        <text>33</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00256"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00265" value="৩৪" type="normal" playOrder="33">
+      <navLabel>
+        <text>৩৪</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00265"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00277" value="৩৫" type="normal" playOrder="34">
+      <navLabel>
+        <text>৩৫</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00277"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00284" value="36" type="normal" playOrder="35">
+      <navLabel>
+        <text>36</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00284"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00294" value="৩৭" type="normal" playOrder="36">
+      <navLabel>
+        <text>৩৭</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00294"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00303" value="৩৮" type="normal" playOrder="37">
+      <navLabel>
+        <text>৩৮</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00303"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00314" value="৩৯" type="normal" playOrder="38">
+      <navLabel>
+        <text>৩৯</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00314"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00324" value="40" type="normal" playOrder="39">
+      <navLabel>
+        <text>40</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00324"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00334" value="৪১" type="normal" playOrder="40">
+      <navLabel>
+        <text>৪১</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00334"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00345" value="৪২" type="normal" playOrder="41">
+      <navLabel>
+        <text>৪২</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00345"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00363" value="৪৩" type="normal" playOrder="42">
+      <navLabel>
+        <text>৪৩</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00363"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00375" value="৪৪" type="normal" playOrder="43">
+      <navLabel>
+        <text>৪৪</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00375"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00387" value="৪৫" type="normal" playOrder="44">
+      <navLabel>
+        <text>৪৫</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00387"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00399" value="৪৬" type="normal" playOrder="45">
+      <navLabel>
+        <text>৪৬</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00399"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00410" value="47" type="normal" playOrder="46">
+      <navLabel>
+        <text>47</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00410"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00433" value="৪৮" type="normal" playOrder="47">
+      <navLabel>
+        <text>৪৮</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00433"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00445" value="৪৯" type="normal" playOrder="48">
+      <navLabel>
+        <text>৪৯</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00445"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00451" value="৫০" type="normal" playOrder="49">
+      <navLabel>
+        <text>৫০</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00451"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00460" value="৫১" type="normal" playOrder="50">
+      <navLabel>
+        <text>৫১</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00460"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00469" value="৫২" type="normal" playOrder="51">
+      <navLabel>
+        <text>৫২</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00469"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00485" value="৫৩" type="normal" playOrder="52">
+      <navLabel>
+        <text>৫৩</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00485"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00495" value="৫৪" type="normal" playOrder="53">
+      <navLabel>
+        <text>৫৪</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00495"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00500" value="৫৫" type="normal" playOrder="54">
+      <navLabel>
+        <text>৫৫</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00500"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00508" value="৫৬" type="normal" playOrder="55">
+      <navLabel>
+        <text>৫৬</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00508"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00521" value="৫৭" type="normal" playOrder="56">
+      <navLabel>
+        <text>৫৭</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00521"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00530" value="৫৮" type="normal" playOrder="57">
+      <navLabel>
+        <text>৫৮</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00530"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00541" value="৫৯" type="normal" playOrder="58">
+      <navLabel>
+        <text>৫৯</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00541"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00550" value="60" type="normal" playOrder="59">
+      <navLabel>
+        <text>60</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00550"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00558" value="৬১" type="normal" playOrder="60">
+      <navLabel>
+        <text>৬১</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00558"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00566" value="62" type="normal" playOrder="61">
+      <navLabel>
+        <text>62</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00566"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00584" value="63" type="normal" playOrder="62">
+      <navLabel>
+        <text>63</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00584"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00595" value="64" type="normal" playOrder="63">
+      <navLabel>
+        <text>64</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00595"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00608" value="65" type="normal" playOrder="64">
+      <navLabel>
+        <text>65</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00608"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00620" value="৬৬" type="normal" playOrder="65">
+      <navLabel>
+        <text>৬৬</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00620"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00633" value="৬৭" type="normal" playOrder="66">
+      <navLabel>
+        <text>৬৭</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00633"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00640" value="৬৮" type="normal" playOrder="67">
+      <navLabel>
+        <text>৬৮</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00640"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00651" value="৬৯" type="normal" playOrder="68">
+      <navLabel>
+        <text>৬৯</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00651"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00663" value="70" type="normal" playOrder="69">
+      <navLabel>
+        <text>70</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00663"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00671" value="৭১" type="normal" playOrder="70">
+      <navLabel>
+        <text>৭১</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00671"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00679" value="72" type="normal" playOrder="71">
+      <navLabel>
+        <text>72</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00679"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00687" value="৭৩" type="normal" playOrder="72">
+      <navLabel>
+        <text>৭৩</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00687"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00696" value="74" type="normal" playOrder="73">
+      <navLabel>
+        <text>74</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00696"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00705" value="৭৫" type="normal" playOrder="74">
+      <navLabel>
+        <text>৭৫</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00705"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00717" value="৭৬" type="normal" playOrder="75">
+      <navLabel>
+        <text>৭৬</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00717"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00731" value="77" type="normal" playOrder="76">
+      <navLabel>
+        <text>77</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00731"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00741" value="78" type="normal" playOrder="77">
+      <navLabel>
+        <text>78</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00741"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00747" value="৭৯" type="normal" playOrder="78">
+      <navLabel>
+        <text>৭৯</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00747"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00754" value="৮০" type="normal" playOrder="79">
+      <navLabel>
+        <text>৮০</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00754"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00763" value="৮১" type="normal" playOrder="80">
+      <navLabel>
+        <text>৮১</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00763"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00773" value="৮২" type="normal" playOrder="81">
+      <navLabel>
+        <text>৮২</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00773"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00785" value="83" type="normal" playOrder="82">
+      <navLabel>
+        <text>83</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00785"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00797" value="৮৪" type="normal" playOrder="83">
+      <navLabel>
+        <text>৮৪</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00797"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00805" value="৮৫" type="normal" playOrder="84">
+      <navLabel>
+        <text>৮৫</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00805"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00814" value="৮৬" type="normal" playOrder="85">
+      <navLabel>
+        <text>৮৬</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00814"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00824" value="৮৭" type="normal" playOrder="86">
+      <navLabel>
+        <text>৮৭</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00824"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00839" value="৮৮" type="normal" playOrder="87">
+      <navLabel>
+        <text>৮৮</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00839"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00856" value="৮৯" type="normal" playOrder="88">
+      <navLabel>
+        <text>৮৯</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00856"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00861" value="৯০" type="normal" playOrder="89">
+      <navLabel>
+        <text>৯০</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00861"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00871" value="৯১" type="normal" playOrder="90">
+      <navLabel>
+        <text>৯১</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00871"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00877" value="৯২" type="normal" playOrder="91">
+      <navLabel>
+        <text>৯২</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00877"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00891" value="৯৩" type="normal" playOrder="92">
+      <navLabel>
+        <text>৯৩</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00891"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00900" value="৯৪" type="normal" playOrder="93">
+      <navLabel>
+        <text>৯৪</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00900"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00909" value="৯৫" type="normal" playOrder="94">
+      <navLabel>
+        <text>৯৫</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00909"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00917" value="96" type="normal" playOrder="95">
+      <navLabel>
+        <text>96</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00917"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00930" value="৯৭" type="normal" playOrder="96">
+      <navLabel>
+        <text>৯৭</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00930"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00947" value="৯৮" type="normal" playOrder="97">
+      <navLabel>
+        <text>৯৮</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00947"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00959" value="৯৯" type="normal" playOrder="98">
+      <navLabel>
+        <text>৯৯</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00959"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00971" value="১০০" type="normal" playOrder="99">
+      <navLabel>
+        <text>১০০</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00971"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00981" value="101" type="normal" playOrder="100">
+      <navLabel>
+        <text>101</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00981"/>
+    </pageTarget>
+    <pageTarget id="pagenum_00993" value="১০২" type="normal" playOrder="101">
+      <navLabel>
+        <text>১০২</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_00993"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01000" value="১০৩" type="normal" playOrder="102">
+      <navLabel>
+        <text>১০৩</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01000"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01007" value="১০৪" type="normal" playOrder="103">
+      <navLabel>
+        <text>১০৪</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01007"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01021" value="105" type="normal" playOrder="104">
+      <navLabel>
+        <text>105</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01021"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01031" value="১০৬" type="normal" playOrder="105">
+      <navLabel>
+        <text>১০৬</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01031"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01039" value="১০৭" type="normal" playOrder="106">
+      <navLabel>
+        <text>১০৭</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01039"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01057" value="১০৮" type="normal" playOrder="107">
+      <navLabel>
+        <text>১০৮</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01057"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01065" value="১০৯" type="normal" playOrder="108">
+      <navLabel>
+        <text>১০৯</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01065"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01072" value="১১০" type="normal" playOrder="109">
+      <navLabel>
+        <text>১১০</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01072"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01082" value="১১১" type="normal" playOrder="110">
+      <navLabel>
+        <text>১১১</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01082"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01096" value="১১২" type="normal" playOrder="111">
+      <navLabel>
+        <text>১১২</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01096"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01105" value="১১৩" type="normal" playOrder="112">
+      <navLabel>
+        <text>১১৩</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01105"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01113" value="১১৪" type="normal" playOrder="113">
+      <navLabel>
+        <text>১১৪</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01113"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01123" value="১১৫" type="normal" playOrder="114">
+      <navLabel>
+        <text>১১৫</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01123"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01130" value="১১৬" type="normal" playOrder="115">
+      <navLabel>
+        <text>১১৬</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01130"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01138" value="১১৭" type="normal" playOrder="116">
+      <navLabel>
+        <text>১১৭</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01138"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01147" value="১১৮" type="normal" playOrder="117">
+      <navLabel>
+        <text>১১৮</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01147"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01155" value="১১৯" type="normal" playOrder="118">
+      <navLabel>
+        <text>১১৯</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01155"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01166" value="১২০" type="normal" playOrder="119">
+      <navLabel>
+        <text>১২০</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01166"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01179" value="১২১" type="normal" playOrder="120">
+      <navLabel>
+        <text>১২১</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01179"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01188" value="122" type="normal" playOrder="121">
+      <navLabel>
+        <text>122</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01188"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01191" value="১২৩" type="normal" playOrder="122">
+      <navLabel>
+        <text>১২৩</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01191"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01202" value="১২৪" type="normal" playOrder="123">
+      <navLabel>
+        <text>১২৪</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01202"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01210" value="১২৫" type="normal" playOrder="124">
+      <navLabel>
+        <text>১২৫</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01210"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01220" value="১২৬" type="normal" playOrder="125">
+      <navLabel>
+        <text>১২৬</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01220"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01232" value="১২৭" type="normal" playOrder="126">
+      <navLabel>
+        <text>১২৭</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01232"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01243" value="১২৮" type="normal" playOrder="127">
+      <navLabel>
+        <text>১২৮</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01243"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01259" value="১২৯" type="normal" playOrder="128">
+      <navLabel>
+        <text>১২৯</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01259"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01263" value="১৩০" type="normal" playOrder="129">
+      <navLabel>
+        <text>১৩০</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01263"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01277" value="১৩১" type="normal" playOrder="130">
+      <navLabel>
+        <text>১৩১</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01277"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01289" value="১৩২" type="normal" playOrder="131">
+      <navLabel>
+        <text>১৩২</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01289"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01303" value="১৩৩" type="normal" playOrder="132">
+      <navLabel>
+        <text>১৩৩</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01303"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01313" value="১৩৪" type="normal" playOrder="133">
+      <navLabel>
+        <text>১৩৪</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01313"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01320" value="১৩৫" type="normal" playOrder="134">
+      <navLabel>
+        <text>১৩৫</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01320"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01325" value="136" type="normal" playOrder="135">
+      <navLabel>
+        <text>136</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01325"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01335" value="১৩৭" type="normal" playOrder="136">
+      <navLabel>
+        <text>১৩৭</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01335"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01353" value="138" type="normal" playOrder="137">
+      <navLabel>
+        <text>138</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01353"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01373" value="১৩৯" type="normal" playOrder="138">
+      <navLabel>
+        <text>১৩৯</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01373"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01388" value="140" type="normal" playOrder="139">
+      <navLabel>
+        <text>140</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01388"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01392" value="১৪১" type="normal" playOrder="140">
+      <navLabel>
+        <text>১৪১</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01392"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01401" value="১৪২" type="normal" playOrder="141">
+      <navLabel>
+        <text>১৪২</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01401"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01415" value="১৪৩" type="normal" playOrder="142">
+      <navLabel>
+        <text>১৪৩</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01415"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01431" value="১৪৪" type="normal" playOrder="143">
+      <navLabel>
+        <text>১৪৪</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01431"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01440" value="১৪৫" type="normal" playOrder="144">
+      <navLabel>
+        <text>১৪৫</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01440"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01452" value="146" type="normal" playOrder="145">
+      <navLabel>
+        <text>146</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01452"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01469" value="147" type="normal" playOrder="146">
+      <navLabel>
+        <text>147</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01469"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01478" value="148" type="normal" playOrder="147">
+      <navLabel>
+        <text>148</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01478"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01484" value="১৪৯" type="normal" playOrder="148">
+      <navLabel>
+        <text>১৪৯</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01484"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01492" value="১৫০" type="normal" playOrder="149">
+      <navLabel>
+        <text>১৫০</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01492"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01505" value="১৫১" type="normal" playOrder="150">
+      <navLabel>
+        <text>১৫১</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01505"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01517" value="152" type="normal" playOrder="151">
+      <navLabel>
+        <text>152</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01517"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01524" value="১৫৩" type="normal" playOrder="152">
+      <navLabel>
+        <text>১৫৩</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01524"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01534" value="১৫৪" type="normal" playOrder="153">
+      <navLabel>
+        <text>১৫৪</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01534"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01546" value="১৫৫" type="normal" playOrder="154">
+      <navLabel>
+        <text>১৫৫</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01546"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01554" value="১৫৬" type="normal" playOrder="155">
+      <navLabel>
+        <text>১৫৬</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01554"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01565" value="১৫৭" type="normal" playOrder="156">
+      <navLabel>
+        <text>১৫৭</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01565"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01576" value="১৫৮" type="normal" playOrder="157">
+      <navLabel>
+        <text>১৫৮</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01576"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01584" value="১৫৯" type="normal" playOrder="158">
+      <navLabel>
+        <text>১৫৯</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01584"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01592" value="160" type="normal" playOrder="159">
+      <navLabel>
+        <text>160</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01592"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01601" value="১৬১" type="normal" playOrder="160">
+      <navLabel>
+        <text>১৬১</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01601"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01609" value="১৬২" type="normal" playOrder="161">
+      <navLabel>
+        <text>১৬২</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01609"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01613" value="163" type="normal" playOrder="162">
+      <navLabel>
+        <text>163</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01613"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01625" value="১৬৪" type="normal" playOrder="163">
+      <navLabel>
+        <text>১৬৪</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01625"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01634" value="১৬৫" type="normal" playOrder="164">
+      <navLabel>
+        <text>১৬৫</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01634"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01652" value="১৬৬" type="normal" playOrder="165">
+      <navLabel>
+        <text>১৬৬</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01652"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01664" value="১৬৭" type="normal" playOrder="166">
+      <navLabel>
+        <text>১৬৭</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01664"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01677" value="১৬৮" type="normal" playOrder="167">
+      <navLabel>
+        <text>১৬৮</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01677"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01688" value="১৬৯" type="normal" playOrder="168">
+      <navLabel>
+        <text>১৬৯</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01688"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01703" value="১৭০" type="normal" playOrder="169">
+      <navLabel>
+        <text>১৭০</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01703"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01713" value="১৭১" type="normal" playOrder="170">
+      <navLabel>
+        <text>১৭১</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01713"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01726" value="১৭২" type="normal" playOrder="171">
+      <navLabel>
+        <text>১৭২</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01726"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01740" value="১৭৩" type="normal" playOrder="172">
+      <navLabel>
+        <text>১৭৩</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01740"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01760" value="১৭৪" type="normal" playOrder="173">
+      <navLabel>
+        <text>১৭৪</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01760"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01769" value="১৭৫" type="normal" playOrder="174">
+      <navLabel>
+        <text>১৭৫</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01769"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01779" value="১৭৬" type="normal" playOrder="175">
+      <navLabel>
+        <text>১৭৬</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01779"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01795" value="177" type="normal" playOrder="176">
+      <navLabel>
+        <text>177</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01795"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01803" value="178" type="normal" playOrder="177">
+      <navLabel>
+        <text>178</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01803"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01814" value="১৭৯" type="normal" playOrder="178">
+      <navLabel>
+        <text>১৭৯</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01814"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01825" value="১৮০" type="normal" playOrder="179">
+      <navLabel>
+        <text>১৮০</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01825"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01841" value="181" type="normal" playOrder="180">
+      <navLabel>
+        <text>181</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01841"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01843" value="১৮২" type="normal" playOrder="181">
+      <navLabel>
+        <text>১৮২</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01843"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01854" value="১৮৩" type="normal" playOrder="182">
+      <navLabel>
+        <text>১৮৩</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01854"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01869" value="184" type="normal" playOrder="183">
+      <navLabel>
+        <text>184</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01869"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01872" value="১৮৫" type="normal" playOrder="184">
+      <navLabel>
+        <text>১৮৫</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01872"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01883" value="186" type="normal" playOrder="185">
+      <navLabel>
+        <text>186</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01883"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01892" value="১৮৭" type="normal" playOrder="186">
+      <navLabel>
+        <text>১৮৭</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01892"/>
+    </pageTarget>
+    <pageTarget id="pagenum_01898" value="১৮৮" type="normal" playOrder="187">
+      <navLabel>
+        <text>১৮৮</text>
+      </navLabel>
+      <content src="machine_learning_algorithm_daisy.smil#pagenum_01898"/>
+    </pageTarget>
+  </pageList>
+</ncx>

@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<files>
+  <file name="__ia_thumb.jpg" source="original">
+    <mtime>1692966807</mtime>
+    <size>17493</size>
+    <md5>75382f0565e2d8a238e1d1612dae3d43</md5>
+    <crc32>9774265c</crc32>
+    <sha1>f36e71fc4e276cb033d4e921cf413a3af3a0537b</sha1>
+    <format>Item Tile</format>
+    <rotation>0</rotation>
+  </file>
+  <file name="machine_learning_algorithm_archive.torrent" source="metadata">
+    <btih>00a446c4980b468b6d4c89ed617e256903f4afe6</btih>
+    <mtime>1751143878</mtime>
+    <size>8032</size>
+    <md5>3ce641efadc3110fa130990ca2928f72</md5>
+    <crc32>15c733cc</crc32>
+    <sha1>be7f0a18b079de926d55b39a1f7f6cbe411442a5</sha1>
+    <format>Archive BitTorrent</format>
+  </file>
+  <file name="machine_learning_algorithm_files.xml" source="original">
+    <format>Item Image</format>
+    <md5>69932bd87c077d89239ec40921a2b79f</md5>
+    <summation>md5</summation>
+    <viruscheck>1692967130</viruscheck>
+  </file>
+  <file name="machine_learning_algorithm_meta.sqlite" source="original">
+    <mtime>1692849649</mtime>
+    <size>45056</size>
+    <md5>dcc080b74076a631ed8170e7d711e7af</md5>
+    <crc32>54e79f28</crc32>
+    <sha1>14cf33138cf2e1e69947d5c0bf69315bba76c6ac</sha1>
+    <format>Item Image</format>
+  </file>
+  <file name="machine_learning_algorithm_meta.xml" source="original">
+    <mtime>1751143875</mtime>
+    <size>6758</size>
+    <md5>2f6043be17286ccb50752dc782872b09</md5>
+    <crc32>67022df1</crc32>
+    <sha1>ecb5371722c4b48edb2aceeab22b2100c6ad3c20</sha1>
+    <format>Item Image</format>
+  </file>
+  <file name="মেশিন লার্নিং অ‍্যালগরিদম.epub" source="derivative">
+    <original>মেশিন লার্নিং অ‍্যালগরিদম_hocr.html</original>
+    <mtime>1722010331</mtime>
+    <size>3179596</size>
+    <md5>5b313e201a47c71602cc2119ea823c11</md5>
+    <crc32>8089c40d</crc32>
+    <sha1>4556f69030ce883245ce19094b9782f5a20034f9</sha1>
+    <format>EPUB</format>
+  </file>
+  <file name="মেশিন লার্নিং অ‍্যালগরিদম.pdf" source="original">
+    <mtime>1692849618</mtime>
+    <size>32407280</size>
+    <md5>ce2fe8d2b13414f214abb342b47accd4</md5>
+    <crc32>f6909f93</crc32>
+    <sha1>1bd196593331005925a61412a33171938f1a36b7</sha1>
+    <format>Image Container PDF</format>
+    <viruscheck>1692850007</viruscheck>
+  </file>
+  <file name="মেশিন লার্নিং অ‍্যালগরিদম_chocr.html.gz" source="derivative">
+    <ocr>tesseract 5.3.0-3-g9920</ocr>
+    <ocr_parameters>lang-ben;two-pass-disabled;pass-dpi-disabled;autonomous-mode-disabled;binarisation-method-otsu</ocr_parameters>
+    <ocr_module_version>0.0.21</ocr_module_version>
+    <ocr_detected_script>Bengali</ocr_detected_script>
+    <ocr_detected_script_conf>1.0000</ocr_detected_script_conf>
+    <ocr_detected_lang>bn</ocr_detected_lang>
+    <ocr_detected_lang_conf>1.0000</ocr_detected_lang_conf>
+    <format>chOCR</format>
+    <original>মেশিন লার্নিং অ‍্যালগরিদম_jp2.zip</original>
+    <mtime>1692850610</mtime>
+    <size>3269051</size>
+    <md5>505aafef2af978bdb5b2d7059c36aee6</md5>
+    <crc32>6eb42106</crc32>
+    <sha1>50059613720c90a31a30a53033ee796b3ad0a62a</sha1>
+  </file>
+  <file name="মেশিন লার্নিং অ‍্যালগরিদম_daisy.zip" source="derivative">
+    <original>মেশিন লার্নিং অ‍্যালগরিদম_hocr.html</original>
+    <mtime>1725189501</mtime>
+    <size>188928</size>
+    <md5>057c2f2e31221862c5f97e270835b360</md5>
+    <crc32>6c307ada</crc32>
+    <sha1>d03f1da8aae90ae8bd3f956f0526bac6bfbba84b</sha1>
+    <format>Daisy</format>
+    <filecount>9</filecount>
+  </file>
+  <file name="মেশিন লার্নিং অ‍্যালগরিদম_djvu.txt" source="derivative">
+    <format>DjVuTXT</format>
+    <original>মেশিন লার্নিং অ‍্যালগরিদম_djvu.xml</original>
+    <mtime>1692850651</mtime>
+    <size>555893</size>
+    <md5>86474814cf078f467066dab19fd6f0ef</md5>
+    <crc32>8fab0cd5</crc32>
+    <sha1>224bca1b2daec019b18253b5a965ad3b9d7b620a</sha1>
+  </file>
+  <file name="মেশিন লার্নিং অ‍্যালগরিদম_djvu.xml" source="derivative">
+    <format>Djvu XML</format>
+    <original>মেশিন লার্নিং অ‍্যালগরিদম_hocr.html</original>
+    <mtime>1692850631</mtime>
+    <size>3414355</size>
+    <md5>5970cc6f5b9404a500d22f0afb76fe1b</md5>
+    <crc32>30062cf2</crc32>
+    <sha1>a2e77b636b5070176517add9048d274a9bf337a2</sha1>
+  </file>
+  <file name="মেশিন লার্নিং অ‍্যালগরিদম_hocr.html" source="derivative">
+    <hocr_char_to_word_module_version>1.2.0</hocr_char_to_word_module_version>
+    <hocr_char_to_word_hocr_version>1.1.45</hocr_char_to_word_hocr_version>
+    <ocr_parameters>lang-ben;two-pass-disabled;pass-dpi-disabled;autonomous-mode-disabled;binarisation-method-otsu</ocr_parameters>
+    <ocr_module_version>0.0.21</ocr_module_version>
+    <ocr_detected_script>Bengali</ocr_detected_script>
+    <ocr_detected_script_conf>1.0000</ocr_detected_script_conf>
+    <ocr_detected_lang>bn</ocr_detected_lang>
+    <ocr_detected_lang_conf>1.0000</ocr_detected_lang_conf>
+    <format>hOCR</format>
+    <original>মেশিন লার্নিং অ‍্যালগরিদম_chocr.html.gz</original>
+    <mtime>1692850623</mtime>
+    <size>6033318</size>
+    <md5>520faa2a2d6f6e2c68d807ad31342630</md5>
+    <crc32>dde07483</crc32>
+    <sha1>2a436a704c19f35026baf7c788a0000d9cc1f0f0</sha1>
+  </file>
+  <file name="মেশিন লার্নিং অ‍্যালগরিদম_hocr_pageindex.json.gz" source="derivative">
+    <hocr_pageindex_module_version>1.0.0</hocr_pageindex_module_version>
+    <hocr_pageindex_hocr_version>1.1.15</hocr_pageindex_hocr_version>
+    <format>OCR Page Index</format>
+    <original>মেশিন লার্নিং অ‍্যালগরিদম_hocr.html</original>
+    <mtime>1692850636</mtime>
+    <size>2225</size>
+    <md5>24bcee85a2a8ec91ca6a02e7d4ee2401</md5>
+    <crc32>aed7ead3</crc32>
+    <sha1>296ff2980854e108dc49793af1ca490d35206ef3</sha1>
+  </file>
+  <file name="মেশিন লার্নিং অ‍্যালগরিদম_hocr_searchtext.txt.gz" source="derivative">
+    <hocr_fts_text_module_version>1.1.0</hocr_fts_text_module_version>
+    <hocr_fts_text_hocr_version>1.1.15</hocr_fts_text_hocr_version>
+    <word_conf_0_10>1476</word_conf_0_10>
+    <word_conf_11_20>673</word_conf_11_20>
+    <word_conf_21_30>799</word_conf_21_30>
+    <word_conf_31_40>921</word_conf_31_40>
+    <word_conf_41_50>1105</word_conf_41_50>
+    <word_conf_51_60>1155</word_conf_51_60>
+    <word_conf_61_70>1287</word_conf_61_70>
+    <word_conf_71_80>1642</word_conf_71_80>
+    <word_conf_81_90>5041</word_conf_81_90>
+    <word_conf_91_100>23366</word_conf_91_100>
+    <format>OCR Search Text</format>
+    <original>মেশিন লার্নিং অ‍্যালগরিদম_hocr.html</original>
+    <mtime>1692850645</mtime>
+    <size>107795</size>
+    <md5>ee6da5ca9207bcb8ef6207fef0a55f37</md5>
+    <crc32>132c909f</crc32>
+    <sha1>7c0b9bcdbf080a5102c5da9133eebf3a6ab0bd86</sha1>
+  </file>
+  <file name="মেশিন লার্নিং অ‍্যালগরিদম_jp2.zip" source="derivative">
+    <format>Single Page Processed JP2 ZIP</format>
+    <original>মেশিন লার্নিং অ‍্যালগরিদম.pdf</original>
+    <mtime>1692850301</mtime>
+    <size>27908133</size>
+    <md5>81152d25541362956c78e733382a25ef</md5>
+    <crc32>32d5f3bd</crc32>
+    <sha1>b24ef230535f52bb9aac7ff862adf6902cfefc6a</sha1>
+    <filecount>190</filecount>
+  </file>
+  <file name="মেশিন লার্নিং অ‍্যালগরিদম_page_numbers.json" source="derivative">
+    <hocr_pagenumber_module_version>1.0.3</hocr_pagenumber_module_version>
+    <hocr_pagenumber_hocr_version>1.1.54</hocr_pagenumber_hocr_version>
+    <hocr_pagenumber_confidence>100</hocr_pagenumber_confidence>
+    <format>Page Numbers JSON</format>
+    <original>মেশিন লার্নিং অ‍্যালগরিদম_hocr.html</original>
+    <mtime>1693338388</mtime>
+    <size>33827</size>
+    <md5>28baca0f585fb12ecafbed7316cfd2e1</md5>
+    <crc32>3045017f</crc32>
+    <sha1>d04aa744ed3293c5fa598e35b6872cb36a809fd6</sha1>
+  </file>
+  <file name="মেশিন লার্নিং অ‍্যালগরিদম_scandata.xml" source="derivative">
+    <format>Scandata</format>
+    <original>মেশিন লার্নিং অ‍্যালগরিদম_djvu.xml</original>
+    <mtime>1693338388</mtime>
+    <size>68123</size>
+    <md5>ac89174b730e01c07c6cd90fd2db3d99</md5>
+    <crc32>41705166</crc32>
+    <sha1>ae8a755bf157a4b25f61a75434e4a80a8059ab05</sha1>
+  </file>
+  <file name="মেশিন লার্নিং অ‍্যালগরিদম_text.pdf" source="derivative">
+    <pdf_module_version>0.0.23</pdf_module_version>
+    <format>Additional Text PDF</format>
+    <original>মেশিন লার্নিং অ‍্যালগরিদম_page_numbers.json</original>
+    <mtime>1693339200</mtime>
+    <size>5812345</size>
+    <md5>870537b22d352c72911c39b8dcebe1da</md5>
+    <crc32>cf7be409</crc32>
+    <sha1>8be4160a4666ab973e0afbfb5f93c8806fd57ad1</sha1>
+  </file>
+</files>

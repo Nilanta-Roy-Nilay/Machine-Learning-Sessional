@@ -1,0 +1,36 @@
+<?xml version="1.0" ?>
+<!DOCTYPE package
+  PUBLIC '+//ISBN 0-9673008-1-9//DTD OEB 1.2 Package//EN'
+  'http://openebook.org/dtds/oeb-1.2/oebpkg12.dtd'>
+<package xmlns="http://openebook.org/namespaces/oeb-package/1.0/" unique-identifier="bookid">
+  <metadata>
+    <dc-metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oebpackage="http://openebook.org/namespaces/oeb-package/1.0/">
+      <dc:Format>ANSI/NISO Z39.86-2005</dc:Format>
+      <dc:Identifier id="bookid">machine_learning_algorithm</dc:Identifier>
+      <dc:Creator>নাফিস নিহাল</dc:Creator>
+      <dc:Date>2015-11-08</dc:Date>
+      <dc:Description>&lt;span style=&quot;font-weight:bolder;color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);&quot;&gt;সূচীপত্র:&lt;/span&gt;&lt;br style=&quot;color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);&quot; /&gt;&lt;span style=&quot;color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);&quot;&gt;অধ্যায় এক : আর্টিফিশিয়াল ইন্টেলিজেন্স এবং মেশিন লার্নিং&lt;/span&gt;&lt;br style=&quot;color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);&quot; /&gt;&lt;span style=&quot;color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);&quot;&gt;অধ্যায় দুই : বিভিন্ন ধরনের লার্নিং এবং অন্যান্য&lt;/span&gt;&lt;br style=&quot;color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);&quot; /&gt;&lt;span style=&quot;color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);&quot;&gt;অধ্যায় তিন : লিনিয়ার রিগ্রেশন&lt;/span&gt;&lt;br style=&quot;color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);&quot; /&gt;&lt;span style=&quot;color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);&quot;&gt;অধ্যায় চার : লজিস্টিক রিগ্রেশন&lt;/span&gt;&lt;br style=&quot;color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);&quot; /&gt;&lt;span style=&quot;color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);&quot;&gt;অধ্যায় পাঁচ : সাপোর্ট ভেক্টর মেশিন – SVM&lt;/span&gt;&lt;br style=&quot;color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);&quot; /&gt;&lt;span style=&quot;color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);&quot;&gt;অধ্যায় ছয় : কে-নিয়ারেস্ট নেইবর&lt;/span&gt;&lt;br style=&quot;color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);&quot; /&gt;&lt;span style=&quot;color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);&quot;&gt;অধ্যায় সাত : কে-মেনস ক্লাস্টারিং&lt;/span&gt;&lt;br style=&quot;color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);&quot; /&gt;&lt;span style=&quot;color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);&quot;&gt;অধ্যায় আট : নেটিভ বাইস ক্লাসিফিকেশন&lt;/span&gt;&lt;br style=&quot;color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);&quot; /&gt;&lt;span style=&quot;color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);&quot;&gt;অধ্যায় নয় : ডিসিশন ট্রি&lt;/span&gt;&lt;br style=&quot;color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);&quot; /&gt;&lt;span style=&quot;color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);&quot;&gt;অধ্যায় দশ : প্রিন্সিপাল কম্পোনেন্ট এনালাইসিস – PCA&lt;/span&gt;&lt;br style=&quot;color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);&quot; /&gt;&lt;span style=&quot;color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);&quot;&gt;অধ্যায় এগারো : প্রিসেপশন&lt;/span&gt;&lt;br style=&quot;color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);&quot; /&gt;&lt;span style=&quot;color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);&quot;&gt;অধ্যায় বারো : একটু খানি নিউরাল নেটওয়ার্ক&lt;/span&gt;&lt;br style=&quot;color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);&quot; /&gt;&lt;span style=&quot;color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);&quot;&gt;অধ্যায় তেরো : পারফরমেন্স&lt;/span&gt;&lt;br style=&quot;color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);&quot; /&gt;&lt;span style=&quot;color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);&quot;&gt;অধ্যায় চোদ্দো : এরপর কি?&lt;/span&gt;</dc:Description>
+      <dc:Language>bn</dc:Language>
+      <dc:Subject>কম্পিউটার প্রোগ্রামিং</dc:Subject>
+      <dc:Title>মেশিন লার্নিং অ‍্যালগরিদম</dc:Title>
+    </dc-metadata>
+    <x-metadata>
+      <meta name="dtb:multimediaType" content="textNCX"/>
+      <meta name="dtb:multimediaContent" content="text"/>
+      <meta name="dtb:totalTime" content="0"/>
+    </x-metadata>
+  </metadata>
+  <manifest>
+    <item id="xml" href="machine_learning_algorithm_daisy.xml" media-type="application/x-dtbook+xml"/>
+    <item id="opf" href="machine_learning_algorithm_daisy.opf" media-type="text/xml"/>
+    <item id="ncx" href="machine_learning_algorithm_daisy.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="smil" href="machine_learning_algorithm_daisy.smil" media-type="application/smil"/>
+    <item id="daisyTransform" href="daisyTransform.xsl" media-type="text/xsl"/>
+    <item id="daisyCss" href="daisy.css" media-type="text/css"/>
+    <item id="htmlCss" href="html.css" media-type="text/css"/>
+    <item id="resource" href="resource.res" media-type="application/x-dtbresource+xml"/>
+  </manifest>
+  <spine>
+    <itemref idref="smil"/>
+  </spine>
+</package>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+  <identifier>machine_learning_algorithm</identifier>
+  <mediatype>texts</mediatype>
+  <collection>booksbylanguage_bengali</collection>
+  <creator>নাফিস নিহাল</creator>
+  <date>2015-11-08</date>
+  <description>&lt;span style="font-weight:bolder;color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);"&gt;সূচীপত্র:&lt;/span&gt;&lt;br style="color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);" /&gt;&lt;span style="color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);"&gt;অধ্যায় এক : আর্টিফিশিয়াল ইন্টেলিজেন্স এবং মেশিন লার্নিং&lt;/span&gt;&lt;br style="color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);" /&gt;&lt;span style="color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);"&gt;অধ্যায় দুই : বিভিন্ন ধরনের লার্নিং এবং অন্যান্য&lt;/span&gt;&lt;br style="color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);" /&gt;&lt;span style="color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);"&gt;অধ্যায় তিন : লিনিয়ার রিগ্রেশন&lt;/span&gt;&lt;br style="color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);" /&gt;&lt;span style="color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);"&gt;অধ্যায় চার : লজিস্টিক রিগ্রেশন&lt;/span&gt;&lt;br style="color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);" /&gt;&lt;span style="color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);"&gt;অধ্যায় পাঁচ : সাপোর্ট ভেক্টর মেশিন – SVM&lt;/span&gt;&lt;br style="color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);" /&gt;&lt;span style="color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);"&gt;অধ্যায় ছয় : কে-নিয়ারেস্ট নেইবর&lt;/span&gt;&lt;br style="color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);" /&gt;&lt;span style="color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);"&gt;অধ্যায় সাত : কে-মেনস ক্লাস্টারিং&lt;/span&gt;&lt;br style="color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);" /&gt;&lt;span style="color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);"&gt;অধ্যায় আট : নেটিভ বাইস ক্লাসিফিকেশন&lt;/span&gt;&lt;br style="color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);" /&gt;&lt;span style="color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);"&gt;অধ্যায় নয় : ডিসিশন ট্রি&lt;/span&gt;&lt;br style="color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);" /&gt;&lt;span style="color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);"&gt;অধ্যায় দশ : প্রিন্সিপাল কম্পোনেন্ট এনালাইসিস – PCA&lt;/span&gt;&lt;br style="color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);" /&gt;&lt;span style="color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);"&gt;অধ্যায় এগারো : প্রিসেপশন&lt;/span&gt;&lt;br style="color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);" /&gt;&lt;span style="color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);"&gt;অধ্যায় বারো : একটু খানি নিউরাল নেটওয়ার্ক&lt;/span&gt;&lt;br style="color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);" /&gt;&lt;span style="color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);"&gt;অধ্যায় তেরো : পারফরমেন্স&lt;/span&gt;&lt;br style="color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);" /&gt;&lt;span style="color:rgb(33,37,41);font-family:HindSiliguriRegular;font-size:14px;background-color:rgb(255,255,255);"&gt;অধ্যায় চোদ্দো : এরপর কি?&lt;/span&gt;</description>
+  <language>ben</language>
+  <licenseurl>https://creativecommons.org/publicdomain/mark/1.0/</licenseurl>
+  <scanner>Internet Archive HTML5 Uploader 1.7.0</scanner>
+  <subject>কম্পিউটার প্রোগ্রামিং</subject>
+  <title>মেশিন লার্নিং অ‍্যালগরিদম</title>
+  <uploader>bacof10524@miqlab.com</uploader>
+  <publicdate>2023-08-24 04:00:33</publicdate>
+  <addeddate>2023-08-24 04:00:33</addeddate>
+  <curation>[curator]validator@archive.org[/curator][date]20230824040647[/date][comment]checked for malware[/comment]</curation>
+  <identifier-access>http://archive.org/details/machine_learning_algorithm</identifier-access>
+  <identifier-ark>ark:/13960/s2tmbv62jf0</identifier-ark>
+  <ppi>150</ppi>
+  <ocr>tesseract 5.3.0-3-g9920</ocr>
+  <ocr_parameters>-l ben</ocr_parameters>
+  <ocr_module_version>0.0.21</ocr_module_version>
+  <ocr_detected_script>Bengali</ocr_detected_script>
+  <ocr_detected_script_conf>1.0000</ocr_detected_script_conf>
+  <ocr_detected_lang>bn</ocr_detected_lang>
+  <ocr_detected_lang_conf>1.0000</ocr_detected_lang_conf>
+  <year>2015</year>
+  <page_number_confidence>100</page_number_confidence>
+  <page_number_module_version>1.0.3</page_number_module_version>
+  <pdf_module_version>0.0.23</pdf_module_version>
+  <collection>booksbylanguage</collection>
+  <collection_added>booksbylanguage</collection_added>
+</metadata>
